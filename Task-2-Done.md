@@ -9,3 +9,10 @@ Note: [Check this file for reference](https://github.com/Soumya2424/90DaysOfDevO
 
 Check the basic_linux_commands.md file on the same directory day2
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+pwd - print working directory. 
+ls -a - List all the files or directories including hidden files
+
+
+
+
