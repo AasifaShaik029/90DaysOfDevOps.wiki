@@ -15,6 +15,9 @@ DevOps is a methodology that builds the gap between developers and operations te
 DevOps symbol represents the infinity sign which means it is a continuous process of improving the activities of developers and the operations team. Enables the organization’s ability to deliver applications and services at high velocity.
 
 This DevOps culture is implemented by using different tools.
+<img width="486" alt="p36" src="https://user-images.githubusercontent.com/41734473/213089598-2e0bffa8-919f-4256-91df-661af94462b3.png">
+
+
 
 ### Automation:
 
