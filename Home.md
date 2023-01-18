@@ -4,7 +4,7 @@
 
 🗸 Why is DevOps Important?
 
-DevOps
+### DevOps
 
 Dev- Developers
 
@@ -16,8 +16,7 @@ DevOps symbol represents the infinity sign which means it is a continuous proces
 
 This DevOps culture is implemented by using different tools.
 
-
-**Automation:**
+### Automation:
 
 Automation is automating repetitive manual tasks without human intervention. In the DevOps lifecycle, automation applies to development, design, deployment, release, and monitoring processes.
 
