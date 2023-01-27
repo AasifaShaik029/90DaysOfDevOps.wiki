@@ -21,5 +21,10 @@ Don't forget to post your progress on Linkedin. Till then Happy learning :)
 
 
 ***
+Jenkins in my own words:
+Jenkins is CICD tool used for automating the jobs. A job is nothing but a automated process of build our source code. It performs CI continuous integration and CD continuos delivery. 
+
+### Create a freestyle pipeline to print "Hello World!! 
+
 
 
