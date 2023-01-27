@@ -13,10 +13,9 @@ Nowadays, humans are becoming lazy😴 day by day so even having digital screens
 Here, I’m referring to that part of automation where we need not have to look upon a process(here called a job) for completion and after it doing another job. For that, we have Jenkins with us.
 Note: By now Jenkins should be installed on your machine(as it was a part of previous tasks, if not follow [Installation Guide](https://youtu.be/OkVtBKqMt7I))
 
-Tasks:
+### Tasks:
 1. What you understood in Jenkin, write a small article in your own words (Don't copy from Internet Directly)
-
-2.Create a freestyle pipeline to print "Hello World!! Hint: Use link for [Article](https://www.geeksforgeeks.org/what-is-jenkins)
+2. Create a freestyle pipeline to print "Hello World!! Hint: Use the link for [Article](https://www.geeksforgeeks.org/what-is-jenkins)
 
 Don't forget to post your progress on Linkedin. Till then Happy learning :)
----
+
