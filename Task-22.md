@@ -22,9 +22,20 @@ Don't forget to post your progress on Linkedin. Till then Happy learning :)
 
 ***
 ### Jenkins in my own words:
-Jenkins is CICD tool used for automating the jobs. A job is nothing but a automated process of build our source code. It performs CI continuous integration and CD continuos delivery. 
+Jenkins is CICD tool used for automating the jobs and helps developers to build, test and deploy software. . A job is nothing but a automated process of build our source code. It performs CI continuous integration and CD continuos delivery. 
 
 ### Create a freestyle pipeline to print "Hello World!! 
+A Jenkins pipeline is nothing but a sequence of steps that are linked together.
 
+<img width="892" alt="image" src="https://user-images.githubusercontent.com/41734473/215253553-7717f256-72ba-4d3c-a138-ec7cb6993bc6.png">
 
+choose freestyle project
+<img width="586" alt="image" src="https://user-images.githubusercontent.com/41734473/215253586-ca018b6e-cb9a-4ae8-bada-123b61cf5196.png">
+As of now we are not going with git so source code management is none.
+<img width="734" alt="image" src="https://user-images.githubusercontent.com/41734473/215253649-d8886aeb-1764-4fc0-83ca-d607117820d7.png">
+We will use execute shell
+<img width="610" alt="image" src="https://user-images.githubusercontent.com/41734473/215259142-b2540112-c9a7-406d-9c6e-2a797f8a44c0.png">
 
+<img width="663" alt="image" src="https://user-images.githubusercontent.com/41734473/215259170-cd735694-0af0-401b-88b2-639b9b6b9aff.png">
+
+We created a freestyle pipeline which print hello world :)
