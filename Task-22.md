@@ -23,6 +23,10 @@ Don't forget to post your progress on Linkedin. Till then Happy learning :)
 ***
 ### Jenkins in my own words:
 Jenkins is CICD tool used for automating the jobs and helps developers to build, test and deploy software. . A job is nothing but a automated process of build our source code. It performs CI continuous integration and CD continuos delivery. 
+Continuous Delivery (CD) is the practice of continuously building, testing and preparing software for release, but not necessarily releasing it to production automatically.
+Continuous Deployment (CD) takes CD a step further and automatically releases code changes to production as soon as they pass all tests.
+
+In summary, CD is a step towards CD, but CD fully automates the release process to production.
 
 ### Create a freestyle pipeline to print "Hello World!! 
 A Jenkins pipeline is nothing but a sequence of steps that are linked together.
